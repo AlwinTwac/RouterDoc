@@ -1,0 +1,27 @@
+{
+  "url": "http://192.168.100.1/#/r/overview",
+  "title": "T-ELEK",
+  "allText": " admin \nEnglish \nECONET\nOverview\nSetting\nWifi Setting\nDHCP Setting\nMobile Network\nSim Card\nApn Setting\nNetwork Setting\nConnection Test\nSystem\nProduction Info\nUpgrade\nChange Password\nReset\nOverview\nSSID:T-ELEK-4G-59C2\nIMEI:869221071693065\nICCID:8926304195712755502\nIMSI:648041571275550\nSignal:-77\nWAN IP:10.185.4.37\nHardWare:HW5.0\nSoftWare:HMIFI_X8S1U1W1_TEK_V01_0727\nWebServer:WEB1.1\nDevices\n\n\n0s\n\n\nWired\n4s\n\n\nWireless\nBS ID : 3107\nCell ID : 10366209\nCPU Temp : 64\nSysTime: 2025-10-28 13:57:37\nUP time: 0D:0h:48m:51s\nDevice Name\tType\tIP Addr\tMAC Addr\nandroid-eb5572dd09ef3096\n\t\nWireless\n\t\n192.168.100.25\n\t\n00:08:22:d6:27:60\n\n\niPhone\n\t\nWireless\n\t\n192.168.100.163\n\t\nae:25:a7:96:de:d8\n\n\nRedmi-Note-13-Pro-5G\n\t\nWireless\n\t\n192.168.100.226\n\t\n82:45:63:e0:63:13\n\n\nAlwinTwac\n\t\nWireless\n\t\n192.168.100.64\n\t\n08:d4:0c:05:b4:e6",
+  "allButtons": [],
+  "allInputs": [],
+  "tables": [
+    {
+      "index": 0,
+      "rows": 1,
+      "cols": 4,
+      "preview": "Device Name\tType\tIP Addr\tMAC Addr"
+    },
+    {
+      "index": 1,
+      "rows": 4,
+      "cols": 4,
+      "preview": "android-eb5572dd09ef3096\n\t\nWireless\n\t\n192.168.100.25\n\t\n00:08:22:d6:27:60\n\n\niPhone\n\t\nWireless\n\t\n192.168.100.163\n\t\nae:25:a7:96:de:d8\n\n\nRedmi-Note-13-Pro-5G\n\t\nWireless\n\t\n192.168.100.226\n\t\n82:45:63:e0:63:"
+    }
+  ],
+  "divs": [],
+  "scripts": 4,
+  "iframes": [],
+  "windowData": {
+    "clientInformation": "{}"
+  }
+}
